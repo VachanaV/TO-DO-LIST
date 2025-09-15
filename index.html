@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+  <div class="container">
+    <h1>To-Do List</h1>
+    
+    <div class="inputs">
+      <input type="text" id="taskInput" placeholder="Enter task">
+      <input type="date" id="deadlineInput">
+      <select id="priorityInput">
+        <option value="High">High</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="Low">Low</option>
+      </select>
+      <select id="categoryInput">
+        <option value="General" selected>General</option>
+        <option value="Work">Work</option>
+        <option value="Study">Study</option>
+        <option value="Personal">Personal</option>
+        <option value="Shopping">Shopping</option>
+      </select>
+      <button id="addTaskBtn">Add Task</button>
+    </div>
+    
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search tasks">
+      <button id="toggleModeBtn">Toggle Dark/Light Mode</button>
+      <button id="sortBtn">Sort by Deadline</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

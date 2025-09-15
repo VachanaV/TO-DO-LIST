@@ -1,0 +1,121 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    width: 420px;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #f5576c;
+}
+
+.inputs input, .inputs select, .inputs button {
+    margin: 5px 2px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid #f093fb;
+    outline: none;
+    transition: 0.3s;
+}
+
+.inputs input:focus, .inputs select:focus {
+    border-color: #f5576c;
+    box-shadow: 0 0 8px #f5576c;
+}
+
+button {
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.controls {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+.task-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Priority Colors */
+.high { background-color: #ff4d4d; color: white; }
+.medium { background-color: #ffa500; color: white; }
+.low { background-color: #4caf50; color: white; }
+
+/* Buttons */
+.delete-btn, .complete-btn {
+    padding: 5px 10px;
+    border-radius: 8px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+.delete-btn { background-color: white; color: #f5576c; }
+.complete-btn { background-color: white; color: #4caf50; }
+
+.delete-btn:hover, .complete-btn:hover {
+    background-color: #f5576c;
+    color: white;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode .container {
+    background-color: rgba(50, 50, 50, 0.95);
+}
+
+/* Overdue / Near Deadline */
+.overdue { border-left: 4px solid red; }
+.near-deadline { border-left: 4px solid orange; }
